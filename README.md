@@ -56,3 +56,5 @@ python manage.py runserver
 - `/blogs/<int:pk>/update/` — редактирование статьи
 - `/blogs/<int:pk>/delete/` — удаление статьи
 - `/admin/` — административная панель
+"" 
+"* Pull Request ��� �஢�ન ����譥�� ������� 25" 
